@@ -1,0 +1,10 @@
+flask
+flask-socketio
+flask-cors
+ultralytics
+opencv-python
+numpy
+Pillow
+python-dotenv
+flask-jwt-extended
+bcrypt
